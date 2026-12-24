@@ -1,0 +1,5 @@
+# Buscadores e IAs pueden leer todo el sitio
+User-agent: *
+Allow: /
+
+Sitemap: https://giomoreno.com/sitemap.xml
